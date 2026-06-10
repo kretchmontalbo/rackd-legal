@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>RACKD — Privacy Policy</title>
+<style>
+  :root { --bg:#000; --surface:#0a0a0a; --line:#1f1f1f; --text:#fff; --muted:#8a8a8a; --green:#00843d; --gold:#ffcd00; }
+  * { box-sizing: border-box; }
+  body { background: var(--bg); color: var(--text); font: 16px/1.65 -apple-system, "Inter Tight", "Segoe UI", sans-serif; margin: 0; padding: 0 20px 80px; }
+  main { max-width: 720px; margin: 0 auto; }
+  .brand { font-weight: 900; font-size: 28px; letter-spacing: -0.02em; padding: 36px 0 0; }
+  .brand span { color: var(--gold); }
+  h1 { font-size: 32px; margin: 10px 0 4px; }
+  .updated { color: var(--muted); font-size: 13px; margin-bottom: 32px; }
+  h2 { font-size: 20px; margin: 36px 0 10px; border-left: 3px solid var(--green); padding-left: 12px; }
+  p, li { color: #d4d4d4; }
+  table { border-collapse: collapse; width: 100%; font-size: 14px; }
+  th, td { border: 1px solid var(--line); padding: 10px 12px; text-align: left; vertical-align: top; }
+  th { background: var(--surface); }
+  a { color: var(--gold); }
+  .note { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 14px 18px; }
+  footer { margin-top: 56px; color: var(--muted); font-size: 13px; border-top: 1px solid var(--line); padding-top: 20px; }
+</style>
+</head>
+<body>
+<main>
+  <div class="brand">RACKD<span>.</span></div>
+  <h1>Privacy Policy</h1>
+  <div class="updated">Last updated: 11 June 2026</div>
+
+  <p>RACKD ("the app", "we", "us") is a workout tracking app for iOS and Android. This policy explains what information we collect, why, where it lives, and how to get rid of it. We've tried to keep it readable.</p>
+
+  <div class="note"><b>The short version:</b> we store your email address and your workout data. Payments are handled entirely by Apple or Google — we never see your card. There are no passwords in RACKD, so none can ever leak. You can delete your account and all server data from inside the app, any time.</div>
+
+  <h2>1. Information we collect</h2>
+  <table>
+    <tr><th>Data</th><th>Examples</th><th>Why</th></tr>
+    <tr><td>Profile</td><td>Display name, gym chain, experience level, training goal, training days, equipment, injury flags, bodyweight, strength-standards preference</td><td>To personalise programs, recommendations, and your Strength Score</td></tr>
+    <tr><td>Workout data</td><td>Exercises, sets, weights, reps, RIR, personal records, badges, custom workout templates, bodyweight history</td><td>The core function of the app — tracking your training</td></tr>
+    <tr><td>Account</td><td>Email address (if you sign in), or Apple/Google account identifier</td><td>Sign-in and cross-device sync</td></tr>
+    <tr><td>Subscription status</td><td>Whether you have an active RACKD Pro entitlement</td><td>To unlock Pro features</td></tr>
+  </table>
+  <p>We do <b>not</b> collect: passwords (sign-in is via email magic link, Apple, or Google — no password ever exists), payment card details (Apple/Google handle all payment processing), precise location, contacts, photos, or health data from HealthKit/Google Fit.</p>
+
+  <h2>2. Where your data lives</h2>
+  <ul>
+    <li><b>On your device.</b> RACKD is local-first: your data is stored on your phone and the app works fully offline. If you never sign in, your data never leaves your device.</li>
+    <li><b>Supabase (database & authentication)</b> — if you sign in, your profile and workout data sync to our database hosted by Supabase on AWS in Sydney, Australia, protected by row-level security so each account can only ever access its own rows, and encrypted at rest and in transit.</li>
+    <li><b>RevenueCat (subscriptions)</b> — processes App Store / Play Store receipts to determine your Pro status. Receives your app user ID and purchase receipt; never your card.</li>
+    <li><b>Apple / Google (payments)</b> — all payment processing, per their own privacy policies.</li>
+  </ul>
+
+  <h2>3. What we don't do</h2>
+  <ul>
+    <li>We don't sell your data, full stop.</li>
+    <li>We don't show third-party ads or share data with ad networks.</li>
+    <li>We don't use your data to train AI models. The "AI Coach" feature runs on simple arithmetic over your own recent sets, on your device.</li>
+  </ul>
+
+  <h2>4. Account deletion</h2>
+  <p>Settings → "Delete my account" permanently removes your profile, workout history, custom templates, badges, and authentication record from our servers. This completes within 30 days (typically immediately). Local data on your device can be wiped separately via Settings → "Reset all local data". Active subscriptions are managed by Apple/Google and don't auto-cancel on account deletion — cancel via your App Store or Play Store subscription settings.</p>
+
+  <h2>5. Data retention</h2>
+  <p>We keep your synced data for as long as your account exists. Delete your account and it's gone. We don't keep shadow copies beyond standard short-lived database backups, which expire automatically.</p>
+
+  <h2>6. Your rights</h2>
+  <p>Under the Australian Privacy Act 1988 (and the GDPR if you're in the EU/UK), you can request access to, correction of, or deletion of your personal information. The deletion flow is built into the app; for anything else, email us and we'll respond within 30 days.</p>
+
+  <h2>7. Children</h2>
+  <p>RACKD is not directed at children under 13, and we don't knowingly collect their data. If you believe a child has created an account, contact us and we'll delete it.</p>
+
+  <h2>8. Changes to this policy</h2>
+  <p>If we make material changes, we'll note the new date at the top of this page and surface the change in the app. Continued use after a change means you accept the updated policy.</p>
+
+  <h2>9. Contact</h2>
+  <p>Privacy questions: <a href="mailto:hello@rackd.app">hello@rackd.app</a></p>
+
+  <footer>RACKD · Made with 💚 in Wentworth Point, NSW, Australia · <a href="./terms.html">Terms of Service</a></footer>
+</main>
+</body>
+</html>
